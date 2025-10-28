@@ -1,0 +1,5 @@
+{
+  "name": "AI Notarial Certificate Checker",
+  "description": "An AI-powered tool to check notarial certificates against state and county rules. Upload a certificate, specify the location, and our AI will analyze it for compliance and potential issues.",
+  "requestFramePermissions": []
+}
